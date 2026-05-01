@@ -53,6 +53,19 @@ python cli.py place-order market --symbol ETHUSDT --side BUY --quantity 0.01
 ```bash
 python cli.py place-order limit --symbol ETHUSDT --side BUY --quantity 0.01 --price 2000
 ```
+## Log File Screenshots
+
+![Screenshot 1](/assets/ss3.png)
+
+![Screenshot 2](/assets/ss1.png)
+
+![Screenshot 3](/assets/ss2.png)
+
+---
+
+## Orders List File Screenshots
+
+![Screenshot 1](/assets/ss4.png)
 
 ## Project Structure
 

@@ -1,0 +1,112 @@
+[2026-05-01 22:17:42,788] [INFO] | [ORDER REQUEST] symbol=ETHUSDT,side=SELL,order_type=MARKET,quantity=0.2,price=None
+[2026-05-01 22:17:43,719] [INFO] | [RAW API RESPONSE]
+{
+  "orderId": 8676885462,
+  "symbol": "ETHUSDT",
+  "status": "NEW",
+  "clientOrderId": "x-Cb7ytekJ95244b27d88d3cfff48a69",
+  "price": "0.00",
+  "avgPrice": "0.00",
+  "origQty": "0.200",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1777654063579
+}
+[2026-05-01 22:17:54,282] [INFO] | [ORDER REQUEST] symbol=ETHUSDT,side=BUY,order_type=LIMIT,quantity=0.1,price=1500.0
+[2026-05-01 22:17:54,709] [INFO] | [RAW API RESPONSE]
+{
+  "orderId": 8676885667,
+  "symbol": "ETHUSDT",
+  "status": "NEW",
+  "clientOrderId": "x-Cb7ytekJ518851c120858bfa2673fe",
+  "price": "1500.00",
+  "avgPrice": "0.00",
+  "origQty": "0.100",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1777654074653
+}
+[2026-05-01 22:18:09,944] [ERROR] | [TRACEBACK]
+Traceback (most recent call last):
+  File "/Users/saswatam/utils/trading_bot/bot/orchestrator.py", line 16, in create_order_request
+    return OrderRequest(symbol, side, order_type, quantity, price)
+  File "/Users/saswatam/utils/trading_bot/bot/orders.py", line 8, in __init__
+    order_validator(symbol, side, order_type, quantity,price)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saswatam/utils/trading_bot/bot/validators.py", line 39, in order_validator
+    price_validator(order_type, price)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/saswatam/utils/trading_bot/bot/validators.py", line 30, in price_validator
+    raise InvalidOrderRequestError(f"price must be greater then 0, got {price}")
+bot.validators.InvalidOrderRequestError: price must be greater then 0, got -1.0
+[2026-05-01 22:18:28,511] [ERROR] | [TRACEBACK]
+Traceback (most recent call last):
+  File "/Users/saswatam/utils/trading_bot/bot/orchestrator.py", line 16, in create_order_request
+    return OrderRequest(symbol, side, order_type, quantity, price)
+  File "/Users/saswatam/utils/trading_bot/bot/orders.py", line 8, in __init__
+    order_validator(symbol, side, order_type, quantity,price)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saswatam/utils/trading_bot/bot/validators.py", line 38, in order_validator
+    quantity_validator(quantity)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/saswatam/utils/trading_bot/bot/validators.py", line 22, in quantity_validator
+    raise InvalidOrderRequestError(f"quantity must be greater then 0, got {quantity}")
+bot.validators.InvalidOrderRequestError: quantity must be greater then 0, got -2.0
+[2026-05-01 22:18:43,311] [INFO] | [ORDER REQUEST] symbol=ETHUSDT,side=BUY,order_type=LIMIT,quantity=0.1,price=1500.0
+[2026-05-01 22:18:43,320] [ERROR] | ConnectionError: No internet connection
+[2026-05-01 22:19:44,718] [INFO] | [ORDER REQUEST] symbol=ETHUSDT,side=BUY,order_type=LIMIT,quantity=0.1,price=2000.0
+[2026-05-01 22:19:45,578] [INFO] | [RAW API RESPONSE]
+{
+  "orderId": 8676887731,
+  "symbol": "ETHUSDT",
+  "status": "NEW",
+  "clientOrderId": "x-Cb7ytekJ735b4cd917311770e533e8",
+  "price": "2000.00",
+  "avgPrice": "0.00",
+  "origQty": "0.100",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1777654185437
+}

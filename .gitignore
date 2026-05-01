@@ -5,7 +5,6 @@ venv/
 
 # Bot data
 orders.json
-trading_log.log
 
 # Python
 __pycache__/
