@@ -67,6 +67,10 @@ python cli.py place-order limit --symbol ETHUSDT --side BUY --quantity 0.01 --pr
 
 ![Screenshot 1](/assets/ss4.png)
 
+## Demo Video
+
+The youtube link for the demo video is : https://youtu.be/lZ1kofWWTlE?si=-_964QGbc5BF4Wlf
+
 ## Project Structure
 
 | File | Description |
